@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid #252525;
+    outline-offset: 3px;
+  }
+}
+
+/* The time slider looks like a player's progress bar. */
+.timeline {
+  --done: 100%;
+  appearance: none;
+  height: 44px;
+  background:
+    linear-gradient(#e0142f, #e0142f) left center / var(--done) 8px no-repeat,
+    linear-gradient(#d4d4d4, #d4d4d4) center / 100% 8px no-repeat;
+  cursor: pointer;
+}
+.timeline::-webkit-slider-thumb {
+  appearance: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: url("/favicon.svg") center / cover;
+}
+.timeline::-moz-range-thumb {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 50%;
+  background: url("/favicon.svg") center / cover;
+}
