@@ -4,7 +4,7 @@
 
 Free animated short films, picked by how much time you have.
 
-**[Live site](https://nizam-ph-tube.netlify.app)**
+**[Live site](https://ph-tube-films.netlify.app)**
 
 ## Features
 
